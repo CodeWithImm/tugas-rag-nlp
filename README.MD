@@ -263,13 +263,6 @@ SCORE_THRESHOLD = 0.30 # skor minimum cosine similarity
 
 ---
 
-## 📝 Tips Eksperimen
-
-* Pakai PDF minimal 1 halaman, maksimal 10 halaman, biar gak berat
-* Coba berbagai jenis pertanyaan: **definisi**, **konteks**, dan **reasoning**
-* Catat kapan sistem salah & mengapa
-* Ubah **satu parameter pada satu waktu** agar bisa melihat pengaruhnya secara jelas
-* Prioritaskan kualitas insight dalam laporan
 
 ---
 
