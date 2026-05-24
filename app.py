@@ -59,7 +59,7 @@ def get_embedder():
     return _embedder
 
 # (Opsional) Reranker kecil yang cepat
-# Diaktifkan hanya jika USE_RERANKER=True
+# Diaktifkan hanya jika USE_RERANKER = True
 _ce = None
 def get_reranker():
     global _ce
